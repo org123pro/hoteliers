@@ -1,0 +1,7 @@
+{
+  "name": "HostConnect - Hotel Data Collector",
+  "description": "A professional platform for hotel owners to register and manage their property data with AI-assisted profile optimization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
